@@ -1,0 +1,115 @@
+{
+  "version": 2,
+  "template_version": "ba56c49d796df3fbd899",
+  "page_size": 20,
+  "site_id": "1c689dcd5a0df740ff787d97",
+  "owner": "ysydkjm",
+  "repo": "page-f2ce68fe3dc3a5434ac276fc",
+  "title": "泡芙云",
+  "mode": "repo",
+  "articles": [
+    {
+      "id": "f2ce68fe3dc3a5434ac276fc",
+      "a": "泡芙云",
+      "b": "小火箭节点",
+      "entity": "泡芙云",
+      "brand": "泡芙云",
+      "separator": "|",
+      "path": "index.html",
+      "hash": "8ecdeec88a1459a217330bb155cade2162efa7958cb9036e14466b1ebcf7bbed",
+      "content": {
+        "primary_entity": "泡芙云",
+        "keyword1": "泡芙云",
+        "keyword2": "小火箭节点",
+        "content": {
+          "AI_CLIENTS_INTRO": "按设备系统选择对应客户端，参考客户端文档导入订阅。",
+          "AI_CLIENTS_TITLE": "设备与客户端",
+          "AI_CLOSING_TEXT": "根据设备数量和流量需求选定套餐，接着按客户端文档配置订阅。",
+          "AI_CLOSING_TITLE": "选好套餐再配置",
+          "AI_DESCRIPTION": "，泡芙云提供基础版、旗舰版与团队版三档套餐，月流量从100GB到1000GB，支持3至20台设备同时在线。旗舰版额外提供IPLC专线游戏加速优化与全节点原生流媒体解锁，团队版支持企业定制路由与专属客户经理。按年付可节省两个月费用，适合长期使用。",
+          "AI_FEATURES_INTRO": "从套餐流量、设备数量与订阅周期三个角度快速了解泡芙云。",
+          "AI_FEATURES_TITLE": "套餐选择参考",
+          "AI_FEATURE_TEXT_1": "基础版每月100GB流量，旗舰版300GB，团队版1000GB，按实际用量选择。",
+          "AI_FEATURE_TEXT_2": "基础版支持3台设备，旗舰版5台，团队版20台，多人共享选团队版。",
+          "AI_FEATURE_TEXT_3": "月付灵活，年付仅需10个月价格，长期使用年付更省。",
+          "AI_FEATURE_TITLE_1": "按流量选档位",
+          "AI_FEATURE_TITLE_2": "按设备数选版本",
+          "AI_FEATURE_TITLE_3": "按周期选付费",
+          "AI_GUIDE_INTRO": "从选服务到导入订阅，三步完成泡芙云的上手配置。",
+          "AI_GUIDE_TITLE": "配置流程",
+          "AI_HERO_INTRO": "泡芙云提供基础版、旗舰版与团队版三档海外加速服务，覆盖100GB至1000GB月流量，支持3至20台设备同时在线。旗舰版配备IPLC专线游戏加速优化与全节点原生流媒体解锁，按年付可节省两个月费用。",
+          "AI_HERO_SUBTITLE": "三档套餐灵活选",
+          "AI_HIGHLIGHT_1": "月流量100GB至1000GB可选",
+          "AI_HIGHLIGHT_2": "支持3至20台设备同时在线",
+          "AI_HIGHLIGHT_3": "年付仅需10个月价格",
+          "AI_PLANS_INTRO": "基础版¥15/月100GB流量支持3台设备，旗舰版¥35/月300GB流量支持5台设备并含IPLC专线，团队版¥85/月1000GB流量支持20台设备与定制路由。按年付分别为¥150、¥350与¥850。",
+          "AI_PLANS_TITLE": "套餐对比",
+          "AI_STEP_TEXT_1": "按设备数量与月流量需求，在基础版、旗舰版与团队版中选定档位。",
+          "AI_STEP_TEXT_2": "确认操作系统、客户端版本与同时在线设备数是否满足套餐适配要求。",
+          "AI_STEP_TEXT_3": "依照对应客户端文档，将订阅地址导入小火箭等客户端完成配置。",
+          "AI_STEP_TITLE_1": "选定套餐",
+          "AI_STEP_TITLE_2": "查看适配要求",
+          "AI_STEP_TITLE_3": "导入订阅",
+          "AI_VISUAL_TITLE": "泡芙云套餐一目了然",
+          "AI_FAQ_ANSWER_1": "基础版 100GB 适合单人轻量使用；旗舰版 300GB 并支持 5 台设备，适合家庭或高频用户；团队版 1000GB 与 20 台设备面向小型团队。",
+          "AI_FAQ_ANSWER_2": "在对应客户端中导入订阅链接即可，具体操作步骤请参考各客户端的配置文档，配置完成一般自动同步节点。",
+          "AI_FAQ_ANSWER_3": "各套餐支持的在线设备数不同：基础版 3 台，旗舰版 5 台，团队版 20 台。超出数量时，新设备可能无法连接。",
+          "AI_FAQ_ANSWER_4": "月付按各版本标价收取；按年付基础版 ¥150、旗舰版 ¥350、团队版 ¥850，相当于节省两个月费用。",
+          "AI_FAQ_ANSWER_5": "旗舰版和团队版提供不同优先级的工单支持；团队版配有专属客户经理协助处理路由与节点问题。",
+          "AI_FAQ_INTRO": "订阅导入、设备限制与付费周期。",
+          "AI_FAQ_QUESTION_1": "如何根据流量和人数选择套餐？",
+          "AI_FAQ_QUESTION_2": "泡芙云订阅如何导入客户端？",
+          "AI_FAQ_QUESTION_3": "一个账号能同时连接几台设备？",
+          "AI_FAQ_QUESTION_4": "月付和年付的差别是什么？",
+          "AI_FAQ_QUESTION_5": "遇到节点延迟高或断流怎么办？",
+          "AI_FAQ_TITLE": "常见问题"
+        },
+        "plans": [
+          {
+            "name": "基础版",
+            "price": "¥15/月",
+            "annual_price": "按年付仅需 ¥150/年",
+            "features": [
+              "每月 100GB 极速流量",
+              "支持 3 台设备同时在线",
+              "解锁基础流媒体",
+              "普通线路节点池"
+            ]
+          },
+          {
+            "name": "旗舰版",
+            "price": "¥35/月",
+            "annual_price": "按年付仅需 ¥350/年",
+            "featured": true,
+            "features": [
+              "每月 300GB 极速流量",
+              "支持 5 台设备同时在线",
+              "全节点原生流媒体解锁",
+              "IPLC 专线游戏加速优化",
+              "7x24 优先工单支持"
+            ]
+          },
+          {
+            "name": "团队版",
+            "price": "¥85/月",
+            "annual_price": "按年付仅需 ¥850/年",
+            "features": [
+              "每月 1000GB 极速流量",
+              "支持 20 台设备同时在线",
+              "VIP 专属高带宽节点",
+              "支持企业定制路由",
+              "专属客户经理服务"
+            ]
+          }
+        ],
+        "clients": []
+      }
+    }
+  ],
+  "file_hashes": {
+    "index.html": "364dd6e74ba1b17363a54d2d2f4fe87da831d8d92070ece6bf053351df84bd0a",
+    "sitemap.xml": "5e00b480ac0694a6ac4ef4375212fe8ea7cf9930cabbbca22dff8421b1b18742",
+    ".nojekyll": "12ae32cb1ec02d01eda3581b127c1fee3b0dc53572ed6baf239721a03d82e126"
+  },
+  "revision": "febdbed92eb6aed5afb36b6089edae616a532569a7c21e5513d6aaa5a191cacb"
+}
